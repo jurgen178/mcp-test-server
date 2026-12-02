@@ -123,6 +123,14 @@ $env:PORT=4000
 npm start
 ```
 
+For Windows Task Scheduler, run `powershell.exe` with
+`-NoProfile -ExecutionPolicy Bypass -File "C:\mcp-test-server\start-mcp.ps1"`
+(adjust the path to the installation). The script writes UTF-8 output to
+`start-mcp-utf8.log` and leaves the older `start-mcp.log` untouched.
+On an `EADDRINUSE` error, it also logs TCP connections and available process
+details for the affected port. The owner may disappear before it can be queried;
+the log reports lookup failures. The task account needs sufficient permissions.
+
 ## Type Check
 
 ```bash
