@@ -1,0 +1,18 @@
+{
+	"mcpServers": {
+		"bitfabrik-mcp": {
+			"type": "http",
+			"url": "https://bitfabrik.io/mcp",
+			"tools": [
+				"*"
+			]
+		},
+		"mcp-test-server": {
+			"type": "http",
+			"url": "http://localhost:3000/mcp",
+			"tools": [
+				"*"
+			]
+		}
+	}
+}
